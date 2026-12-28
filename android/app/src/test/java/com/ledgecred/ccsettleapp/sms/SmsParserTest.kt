@@ -124,4 +124,21 @@ class SmsParserTest {
         assertEquals(TransactionType.DEBIT, result.type)
         assertEquals("IDFCCD", result.bank)
     }
+
+    @Test
+    fun `HDFC UPI on credit card Txn Rs format is DEBIT`() {
+        val sms = """
+            Txn Rs.55.00
+            On HDFC Bank Card 2019
+            At *5246@ybl
+            by UPI 134661443310
+            On 26-12
+            Not You?
+            Call 18002586161/SMS BLOCK CC 2019 to 7308080808
+        """.trimIndent()
+        val result = SmsParser.classify(sms, "HDFCBK")
+        assertEquals(TransactionType.DEBIT, result.type)
+        assertEquals(5500L, result.amountPaise)
+        assertEquals("2019", result.cardLast4)
+    }
 }

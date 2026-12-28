@@ -12,7 +12,7 @@ const HOLD_KEYWORDS     = ['hold', 'authorization hold', 'pre-auth', 'pre auth']
 const REFUND_KEYWORDS   = ['refund', 'cashback', 'reversal', 'money back']
 // 'credited' not 'credit' — avoids matching "credit card" as a credit transaction
 const CREDIT_KEYWORDS   = ['credited', 'received']
-const DEBIT_KEYWORDS    = ['debited', 'debit', 'withdrawn', 'spent', 'used at', 'paid']
+const DEBIT_KEYWORDS    = ['debited', 'debit', 'withdrawn', 'spent', 'used at', 'paid', 'txn rs']
 // Only explicit card references count — 'xx' alone also matches account numbers
 const CARD_KEYWORDS     = ['credit card', 'debit card']
 
