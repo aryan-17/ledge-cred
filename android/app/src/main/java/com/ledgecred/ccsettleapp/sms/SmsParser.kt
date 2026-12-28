@@ -19,7 +19,7 @@ object SmsParser {
     private val HOLD_KEYWORDS     = listOf("hold", "authorization hold", "pre-auth", "pre auth")
     private val REFUND_KEYWORDS   = listOf("refund", "cashback", "reversal", "money back")
     private val CREDIT_KEYWORDS   = listOf("credited", "received")
-    private val DEBIT_KEYWORDS    = listOf("debited", "debit", "withdrawn", "spent", "used at", "paid")
+    private val DEBIT_KEYWORDS    = listOf("debited", "debit", "withdrawn", "spent", "used at", "paid", "txn rs")
     // Only explicit card references — 'xx' alone also matches account numbers
     private val CARD_KEYWORDS     = listOf("credit card", "debit card")
 
